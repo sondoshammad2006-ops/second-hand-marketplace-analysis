@@ -1,0 +1,790 @@
+{
+  "version": "approved-25-category-policy-v2",
+  "status": "Approved by the explicit final-project instruction",
+  "baseline_sha256": "ed0ae327084fdfdcdea2a8db0b4917c92a83dead5520e3c6884a4c47ee74f2ed",
+  "raw_sha256": "79670a1ebc65c84bc8afd657ca3c10e00e8e330b10ee4248968f17e80f5b611e",
+  "scope": "Category labels only; consolidate overlapping personal-care and health scope, preserve every observation and every unrelated cleaning decision.",
+  "canonical_destinations": [
+    "Agriculture",
+    "Antiques",
+    "Arts and crafts",
+    "Automotive accessories",
+    "Baby products",
+    "Books",
+    "Camping equipment",
+    "Clothing and accessories",
+    "Collectibles",
+    "Commercial equipment",
+    "Electronic Device Accessories",
+    "Electronics",
+    "Furniture",
+    "Garden and outdoor gear",
+    "Health and personal care",
+    "Home decor",
+    "Kitchen and household items",
+    "Musical instruments",
+    "Other used products",
+    "Pet supplies",
+    "Sports equipment",
+    "Stationery and office supplies",
+    "Tools",
+    "Toys and games",
+    "Vehicles"
+  ],
+  "decisions": [
+    {
+      "original_category": "Accessories",
+      "original_count": 4,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Clothing and accessories",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Acoustic guitars",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Musical instruments",
+      "reason": "Musical instrument types. Cases, stands and accessories are not instruments merely because they name one.",
+      "rule": "musical"
+    },
+    {
+      "original_category": "Agriculture",
+      "original_count": 1,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Agriculture",
+      "reason": "Retain a meaningful independent domain; the single observation does not justify forcing it into another group."
+    },
+    {
+      "original_category": "Antiques",
+      "original_count": 3,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Antiques",
+      "reason": "Retain a meaningful age/collectibility category; no unsupported product-type destination is inferred."
+    },
+    {
+      "original_category": "Art and decor",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Home decor",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Arts and crafts",
+      "original_count": 1,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Arts and crafts",
+      "reason": "Retain a meaningful creative/craft group; a dictionary art hierarchy does not establish equivalence with home decoration."
+    },
+    {
+      "original_category": "Automotive accessories",
+      "original_count": 1,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Automotive accessories",
+      "reason": "Retain accessories as distinct from complete vehicles; sharing automotive/car vocabulary is not an is-a merge."
+    },
+    {
+      "original_category": "Baby products",
+      "original_count": 2,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Baby products",
+      "reason": "Retain this existing category; no consolidation is needed to use the open reference taxonomy."
+    },
+    {
+      "original_category": "Bags",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Clothing and accessories",
+      "reason": "Wearable clothing and personal fashion accessories. A bare Accessories label supplies no fashion evidence.",
+      "rule": "clothing"
+    },
+    {
+      "original_category": "Bags and accessories",
+      "original_count": 7,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Clothing and accessories",
+      "reason": "Wearable clothing and personal fashion accessories. A bare Accessories label supplies no fashion evidence.",
+      "rule": "clothing"
+    },
+    {
+      "original_category": "Beauty and personal care",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Health and personal care",
+      "reason": "Health and personal-care labels overlap without a clear, consistently applied boundary in this dataset; consolidate their scope under the existing Health and personal care category.",
+      "rule": "personal_care"
+    },
+    {
+      "original_category": "Bicycle",
+      "original_count": 2,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Sports equipment",
+      "reason": "Sport and exercise equipment, including pedal bicycles as a review hypothesis. Powered qualifiers are deferred rather than assigned for uniformity.",
+      "rule": "sports"
+    },
+    {
+      "original_category": "Books",
+      "original_count": 144,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Books",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Camera",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Electronics",
+      "reason": "Consumer electronic device families. Device accessories are blocked; keyboard names can conflict with musical instruments.",
+      "rule": "electronics"
+    },
+    {
+      "original_category": "Cameras and photography",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Electronics",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Camping equipment",
+      "original_count": 1,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Camping equipment",
+      "reason": "Retain camping as a meaningful outdoor group, not generic sporting/commercial equipment by shared head alone."
+    },
+    {
+      "original_category": "Cars",
+      "original_count": 13,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Vehicles",
+      "reason": "Road vehicle types; automotive accessories require a separate destination. Bicycles are not inferred to be motor vehicles.",
+      "rule": "vehicles"
+    },
+    {
+      "original_category": "Chess",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Toys and games",
+      "reason": "Play items and games/software; consoles are device categories. A console qualifier suppresses the generic game hit.",
+      "rule": "toys_games"
+    },
+    {
+      "original_category": "Clothes",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Clothing and accessories",
+      "reason": "Wearable clothing and personal fashion accessories. A bare Accessories label supplies no fashion evidence.",
+      "rule": "clothing"
+    },
+    {
+      "original_category": "Clothing",
+      "original_count": 9,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Clothing and accessories",
+      "reason": "Wearable clothing and personal fashion accessories. A bare Accessories label supplies no fashion evidence.",
+      "rule": "clothing"
+    },
+    {
+      "original_category": "Clothing and accessories",
+      "original_count": 243,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Clothing and accessories",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Clothing and footwear",
+      "original_count": 2,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Clothing and accessories",
+      "reason": "Wearable clothing and personal fashion accessories. A bare Accessories label supplies no fashion evidence.",
+      "rule": "clothing"
+    },
+    {
+      "original_category": "Collectibles",
+      "original_count": 1,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Collectibles",
+      "reason": "Retain the meaningful collecting domain, distinct from automatic age-based antique classification."
+    },
+    {
+      "original_category": "Commercial equipment",
+      "original_count": 2,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Commercial equipment",
+      "reason": "Retain its business-oriented scope, distinct from household, fitness and camping equipment."
+    },
+    {
+      "original_category": "Computer monitors",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Electronics",
+      "reason": "Consumer electronic device families. Device accessories are blocked; keyboard names can conflict with musical instruments.",
+      "rule": "electronics"
+    },
+    {
+      "original_category": "Cordless drills",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Tools",
+      "reason": "General workshop/hand/power tools; medical and accessory scope is deferred.",
+      "rule": "tools"
+    },
+    {
+      "original_category": "Decor",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Home decor",
+      "reason": "Decorative home goods. Category names combining decor and other families remain conflicts.",
+      "rule": "home_decor"
+    },
+    {
+      "original_category": "Dining tables and chair sets",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Furniture",
+      "reason": "Furniture forms. Mixed furniture/decor labels must not silently lose either concept.",
+      "rule": "furniture"
+    },
+    {
+      "original_category": "Electric Bicycles",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Vehicles",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Electronics",
+      "original_count": 379,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Electronics",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Electronics and accessories",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Electronic Device Accessories",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Electronics and gaming",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Electronics",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Electronics and tech",
+      "original_count": 4,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Electronics",
+      "reason": "Consumer electronic device families. Device accessories are blocked; keyboard names can conflict with musical instruments.",
+      "rule": "electronics"
+    },
+    {
+      "original_category": "Fitness equipment",
+      "original_count": 2,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Sports equipment",
+      "reason": "Sport and exercise equipment, including pedal bicycles as a review hypothesis. Powered qualifiers are deferred rather than assigned for uniformity.",
+      "rule": "sports"
+    },
+    {
+      "original_category": "Footwear",
+      "original_count": 2,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Clothing and accessories",
+      "reason": "Wearable clothing and personal fashion accessories. A bare Accessories label supplies no fashion evidence.",
+      "rule": "clothing"
+    },
+    {
+      "original_category": "Furniture",
+      "original_count": 188,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Furniture",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Furniture and home decor",
+      "original_count": 2,
+      "action": "Split",
+      "origin": "Historical Manual Review",
+      "reason": "Documented historical review adopted in the final category policy.",
+      "record_decisions": [
+        {
+          "record_id": "b29635d689195edfb1af46e072c8f6cc6a4f4478cf8103e3b3e3c203a79f0cc2",
+          "title": "Chandelier / Ceiling Light",
+          "source_student_id": "1230827",
+          "source_row": "13",
+          "destination": "Home decor",
+          "historical_destination": "Home decor",
+          "reason": "Separate actual sofa furniture from decorative ceiling light"
+        },
+        {
+          "record_id": "0fc1dca15c1461f982f17e4e0a50dcabb264ef58148e2422d89b902e7be9383e",
+          "title": "Living Room Sofa Set",
+          "source_student_id": "1230827",
+          "source_row": "14",
+          "destination": "Furniture",
+          "historical_destination": "Furniture",
+          "reason": "Separate actual sofa furniture from decorative ceiling light"
+        }
+      ]
+    },
+    {
+      "original_category": "Games",
+      "original_count": 2,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Toys and games",
+      "reason": "Play items and games/software; consoles are device categories. A console qualifier suppresses the generic game hit.",
+      "rule": "toys_games"
+    },
+    {
+      "original_category": "Garden and outdoor gear",
+      "original_count": 3,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Garden and outdoor gear",
+      "reason": "Retain the useful garden/outdoor scope; do not force it into sports or household categories."
+    },
+    {
+      "original_category": "Gas cookers and ovens",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Kitchen and household items",
+      "reason": "Kitchen goods and named household appliances. Bare household or everyday vocabulary is insufficient to establish this family.",
+      "rule": "kitchen_household"
+    },
+    {
+      "original_category": "Health",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Health and personal care",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Health and personal care",
+      "original_count": 2,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Health and personal care",
+      "reason": "Health and personal-care labels overlap without a clear, consistently applied boundary in this dataset; consolidate their scope under the existing Health and personal care category."
+    },
+    {
+      "original_category": "Home decor",
+      "original_count": 11,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Home decor",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Household and everyday items",
+      "original_count": 2,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Kitchen and household items",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Household appliances",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Kitchen and household items",
+      "reason": "Kitchen goods and named household appliances. Bare household or everyday vocabulary is insufficient to establish this family.",
+      "rule": "kitchen_household"
+    },
+    {
+      "original_category": "Keyboards",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Electronics",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Kitchen",
+      "original_count": 6,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Kitchen and household items",
+      "reason": "Kitchen goods and named household appliances. Bare household or everyday vocabulary is insufficient to establish this family.",
+      "rule": "kitchen_household"
+    },
+    {
+      "original_category": "Kitchen and household",
+      "original_count": 35,
+      "action": "Merge",
+      "origin": "Initial Kitchen Merge",
+      "destination": "Kitchen and household items",
+      "reason": "Explicitly approved equivalent-scope kitchen/household consolidation."
+    },
+    {
+      "original_category": "Kitchen and household items",
+      "original_count": 204,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Kitchen and household items",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Kitchen items",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Kitchen and household items",
+      "reason": "Kitchen goods and named household appliances. Bare household or everyday vocabulary is insufficient to establish this family.",
+      "rule": "kitchen_household"
+    },
+    {
+      "original_category": "Laptops",
+      "original_count": 4,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Electronics",
+      "reason": "Consumer electronic device families. Device accessories are blocked; keyboard names can conflict with musical instruments.",
+      "rule": "electronics"
+    },
+    {
+      "original_category": "Microwave ovens",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Kitchen and household items",
+      "reason": "Kitchen goods and named household appliances. Bare household or everyday vocabulary is insufficient to establish this family.",
+      "rule": "kitchen_household"
+    },
+    {
+      "original_category": "Mobile and tablet accessories",
+      "original_count": 2,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Electronic Device Accessories",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Mobile phones",
+      "original_count": 3,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Electronics",
+      "reason": "Consumer electronic device families. Device accessories are blocked; keyboard names can conflict with musical instruments.",
+      "rule": "electronics"
+    },
+    {
+      "original_category": "Motorcycles",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Vehicles",
+      "reason": "Road vehicle types; automotive accessories require a separate destination. Bicycles are not inferred to be motor vehicles.",
+      "rule": "vehicles"
+    },
+    {
+      "original_category": "Musical instruments",
+      "original_count": 71,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Musical instruments",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Office and household",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Kitchen and household items",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Office and school supplies",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Stationery and office supplies",
+      "reason": "Stationery and explicitly named office/school supplies. Office alone can refer to furniture and is insufficient. The existing combined label preserves office-supply scope.",
+      "rule": "office_supplies"
+    },
+    {
+      "original_category": "Other",
+      "original_count": 2,
+      "action": "Split",
+      "origin": "Historical Manual Review",
+      "reason": "Documented historical review adopted in the final category policy.",
+      "record_decisions": [
+        {
+          "record_id": "839ff7743ede663b0a1ed8d613c2b7a9a6cf78e3d691bf70fedccc46d64b7c87",
+          "title": "Bath & Body Works Winter Cherry Blossom Fragrance Mist 236ml",
+          "source_student_id": "1220322",
+          "source_row": "3",
+          "destination": "Health and personal care",
+          "historical_destination": "Beauty and personal care",
+          "reason": "Historical body-fragrance allocation follows the approved roll-up of overlapping beauty/personal-care labels into Health and personal care."
+        },
+        {
+          "record_id": "25450c61c49f9a37e93b354a935ef178a5808f9f7b3277c5c83d6917d53eba78",
+          "title": "Fine Genuine Handmade Middle Eastern Pictorial Lavar Rug Pre1900",
+          "source_student_id": "1230014",
+          "source_row": "16",
+          "destination": "Home decor",
+          "historical_destination": "Rugs and carpets",
+          "reason": "Description explicitly identifies body fragrance or rug"
+        }
+      ]
+    },
+    {
+      "original_category": "Other used products",
+      "original_count": 48,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Other used products",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Personal care",
+      "original_count": 4,
+      "action": "Merge",
+      "origin": "Approved Category-Level Consolidation",
+      "destination": "Health and personal care",
+      "reason": "Health and personal-care labels overlap without a clear, consistently applied boundary in this dataset; consolidate their scope under the existing Health and personal care category.",
+      "rule": "personal_care"
+    },
+    {
+      "original_category": "Pet supplies",
+      "original_count": 2,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Pet supplies",
+      "reason": "Retain the pet domain; sharing supplies with stationery is not equivalence."
+    },
+    {
+      "original_category": "Phone Accessories",
+      "original_count": 2,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Electronic Device Accessories",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Phones",
+      "original_count": 3,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Electronics",
+      "reason": "Consumer electronic device families. Device accessories are blocked; keyboard names can conflict with musical instruments.",
+      "rule": "electronics"
+    },
+    {
+      "original_category": "Refrigerators",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Kitchen and household items",
+      "reason": "Kitchen goods and named household appliances. Bare household or everyday vocabulary is insufficient to establish this family.",
+      "rule": "kitchen_household"
+    },
+    {
+      "original_category": "Rugs and carpets",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Home decor",
+      "reason": "Decorative home goods. Category names combining decor and other families remain conflicts.",
+      "rule": "home_decor"
+    },
+    {
+      "original_category": "Science textbooks",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Books",
+      "reason": "Books and identifiable publication types; a bookcase does not match the complete word book.",
+      "rule": "books"
+    },
+    {
+      "original_category": "Shoes",
+      "original_count": 3,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Clothing and accessories",
+      "reason": "Wearable clothing and personal fashion accessories. A bare Accessories label supplies no fashion evidence.",
+      "rule": "clothing"
+    },
+    {
+      "original_category": "Smartphone",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Electronics",
+      "reason": "Consumer electronic device families. Device accessories are blocked; keyboard names can conflict with musical instruments.",
+      "rule": "electronics"
+    },
+    {
+      "original_category": "Smartwatch",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Electronics",
+      "reason": "Consumer electronic device families. Device accessories are blocked; keyboard names can conflict with musical instruments.",
+      "rule": "electronics"
+    },
+    {
+      "original_category": "Sports",
+      "original_count": 2,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Sports equipment",
+      "reason": "Sport and exercise equipment, including pedal bicycles as a review hypothesis. Powered qualifiers are deferred rather than assigned for uniformity.",
+      "rule": "sports"
+    },
+    {
+      "original_category": "Sports equipment",
+      "original_count": 132,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Sports equipment",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Stationery",
+      "original_count": 6,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Stationery and office supplies",
+      "reason": "Stationery and explicitly named office/school supplies. Office alone can refer to furniture and is insufficient. The existing combined label preserves office-supply scope.",
+      "rule": "office_supplies"
+    },
+    {
+      "original_category": "Stationery and office supplies",
+      "original_count": 3,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Stationery and office supplies",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Strollers",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Historical Manual Review",
+      "destination": "Baby products",
+      "reason": "Documented historical review adopted in the final category policy."
+    },
+    {
+      "original_category": "Tools",
+      "original_count": 72,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Tools",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Toys",
+      "original_count": 2,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Toys and games",
+      "reason": "Play items and games/software; consoles are device categories. A console qualifier suppresses the generic game hit.",
+      "rule": "toys_games"
+    },
+    {
+      "original_category": "Toys and games",
+      "original_count": 103,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Toys and games",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Vehicles",
+      "original_count": 20,
+      "action": "Retain",
+      "origin": "Retained",
+      "destination": "Vehicles",
+      "reason": "Existing canonical or independent category retained."
+    },
+    {
+      "original_category": "Video game",
+      "original_count": 2,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Toys and games",
+      "reason": "Play items and games/software; consoles are device categories. A console qualifier suppresses the generic game hit.",
+      "rule": "toys_games"
+    },
+    {
+      "original_category": "Video game console",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Electronics",
+      "reason": "Consumer electronic device families. Device accessories are blocked; keyboard names can conflict with musical instruments.",
+      "rule": "electronics"
+    },
+    {
+      "original_category": "Wallets and small leather goods",
+      "original_count": 2,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Clothing and accessories",
+      "reason": "Wearable clothing and personal fashion accessories. A bare Accessories label supplies no fashion evidence.",
+      "rule": "clothing"
+    },
+    {
+      "original_category": "Wardrobes and storage cabinets",
+      "original_count": 1,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Furniture",
+      "reason": "Furniture forms. Mixed furniture/decor labels must not silently lose either concept.",
+      "rule": "furniture"
+    },
+    {
+      "original_category": "Watches and jewelry",
+      "original_count": 3,
+      "action": "Merge",
+      "origin": "Rule-Based Proposal",
+      "destination": "Clothing and accessories",
+      "reason": "Wearable clothing and personal fashion accessories. A bare Accessories label supplies no fashion evidence.",
+      "rule": "clothing"
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "status": "Reviewed vocabulary supporting the approved category-level policy",
+  "policy": "Whole category-name matching with exclusions. Canonical destinations are explicit and independent of frequency. Rules supply evidence; approved decisions govern application.",
+  "spelling_variants": {
+    "jewellery": "jewelry",
+    "motorised": "motorized"
+  },
+  "vague_words": [
+    "other",
+    "misc",
+    "miscellaneous",
+    "unknown",
+    "unspecified"
+  ],
+  "accessory_words": [
+    "accessory",
+    "case",
+    "stand",
+    "holder",
+    "cover",
+    "mount",
+    "charger",
+    "adapter",
+    "cable",
+    "strap",
+    "attachment",
+    "replacement",
+    "part"
+  ],
+  "generic_suffix_words": [
+    "item",
+    "product",
+    "equipment",
+    "supply",
+    "set",
+    "accessory"
+  ],
+  "families": [
+    {
+      "id": "vehicles",
+      "canonical": "Vehicles",
+      "terms": [
+        "vehicle",
+        "car",
+        "motorcycle",
+        "motorbike",
+        "truck",
+        "sedan",
+        "suv",
+        "van"
+      ],
+      "block_accessories": true,
+      "exclude": [],
+      "basis": "Road vehicle types; automotive accessories require a separate destination. Bicycles are not inferred to be motor vehicles."
+    },
+    {
+      "id": "clothing",
+      "canonical": "Clothing and accessories",
+      "terms": [
+        "clothing",
+        "clothes",
+        "apparel",
+        "shoe",
+        "footwear",
+        "bag",
+        "wallet",
+        "fashion accessory",
+        "watch",
+        "jewelry",
+        "leather good"
+      ],
+      "block_accessories": false,
+      "exclude": [],
+      "basis": "Wearable clothing and personal fashion accessories. A bare Accessories label supplies no fashion evidence."
+    },
+    {
+      "id": "electronics",
+      "canonical": "Electronics",
+      "terms": [
+        "electronics",
+        "tech",
+        "phone",
+        "smartphone",
+        "mobile phone",
+        "cell phone",
+        "laptop",
+        "tablet",
+        "computer",
+        "monitor",
+        "camera",
+        "smartwatch",
+        "television",
+        "tv",
+        "console",
+        "keyboard"
+      ],
+      "block_accessories": true,
+      "exclude": [
+        "medical",
+        "industrial"
+      ],
+      "basis": "Consumer electronic device families. Device accessories are blocked; keyboard names can conflict with musical instruments."
+    },
+    {
+      "id": "furniture",
+      "canonical": "Furniture",
+      "terms": [
+        "furniture",
+        "sofa",
+        "couch",
+        "chair",
+        "table",
+        "desk",
+        "wardrobe",
+        "cabinet",
+        "bookcase",
+        "bed",
+        "dresser"
+      ],
+      "block_accessories": true,
+      "exclude": [],
+      "basis": "Furniture forms. Mixed furniture/decor labels must not silently lose either concept."
+    },
+    {
+      "id": "sports",
+      "canonical": "Sports equipment",
+      "terms": [
+        "sport",
+        "bicycle",
+        "fitness",
+        "gym",
+        "treadmill",
+        "athletic",
+        "exercise equipment"
+      ],
+      "block_accessories": true,
+      "exclude": [
+        "electric",
+        "motorized"
+      ],
+      "basis": "Sport and exercise equipment, including pedal bicycles as a review hypothesis. Powered qualifiers are deferred rather than assigned for uniformity."
+    },
+    {
+      "id": "books",
+      "canonical": "Books",
+      "terms": [
+        "book",
+        "textbook",
+        "novel",
+        "dictionary",
+        "encyclopedia"
+      ],
+      "block_accessories": true,
+      "exclude": [],
+      "basis": "Books and identifiable publication types; a bookcase does not match the complete word book."
+    },
+    {
+      "id": "tools",
+      "canonical": "Tools",
+      "terms": [
+        "tool",
+        "drill",
+        "hammer",
+        "saw",
+        "wrench",
+        "screwdriver",
+        "power tool"
+      ],
+      "block_accessories": true,
+      "exclude": [
+        "surgical",
+        "medical"
+      ],
+      "basis": "General workshop/hand/power tools; medical and accessory scope is deferred."
+    },
+    {
+      "id": "musical",
+      "canonical": "Musical instruments",
+      "terms": [
+        "musical instrument",
+        "guitar",
+        "piano",
+        "violin",
+        "cello",
+        "drum",
+        "flute",
+        "trumpet",
+        "saxophone",
+        "keyboard"
+      ],
+      "block_accessories": true,
+      "exclude": [],
+      "basis": "Musical instrument types. Cases, stands and accessories are not instruments merely because they name one."
+    },
+    {
+      "id": "kitchen_household",
+      "canonical": "Kitchen and household items",
+      "terms": [
+        "kitchen",
+        "kitchenware",
+        "cookware",
+        "cutlery",
+        "tableware",
+        "cooker",
+        "oven",
+        "microwave",
+        "refrigerator",
+        "household appliance",
+        "home appliance"
+      ],
+      "block_accessories": true,
+      "exclude": [
+        "commercial",
+        "industrial",
+        "medical"
+      ],
+      "basis": "Kitchen goods and named household appliances. Bare household or everyday vocabulary is insufficient to establish this family."
+    },
+    {
+      "id": "toys_games",
+      "canonical": "Toys and games",
+      "terms": [
+        "toy",
+        "game",
+        "gaming",
+        "puzzle",
+        "chess",
+        "board game",
+        "doll"
+      ],
+      "block_accessories": true,
+      "exclude": [
+        "console",
+        "controller"
+      ],
+      "basis": "Play items and games/software; consoles are device categories. A console qualifier suppresses the generic game hit."
+    },
+    {
+      "id": "home_decor",
+      "canonical": "Home decor",
+      "terms": [
+        "decor",
+        "decoration",
+        "rug",
+        "carpet",
+        "vase",
+        "chandelier"
+      ],
+      "block_accessories": true,
+      "exclude": [],
+      "basis": "Decorative home goods. Category names combining decor and other families remain conflicts."
+    },
+    {
+      "id": "office_supplies",
+      "canonical": "Stationery and office supplies",
+      "terms": [
+        "stationery"
+      ],
+      "cooccurrence": [
+        [
+          "office",
+          "supply"
+        ],
+        [
+          "school",
+          "supply"
+        ]
+      ],
+      "block_accessories": false,
+      "exclude": [],
+      "basis": "Stationery and explicitly named office/school supplies. Office alone can refer to furniture and is insufficient. The existing combined label preserves office-supply scope."
+    },
+    {
+      "id": "personal_care",
+      "canonical": "Health and personal care",
+      "terms": [
+        "personal care",
+        "beauty",
+        "cosmetic",
+        "toiletry",
+        "grooming"
+      ],
+      "block_accessories": false,
+      "exclude": [
+        "medical"
+      ],
+      "basis": "Health and personal-care labels overlap without a clear, consistently applied boundary in this dataset; consolidate their scope under the existing Health and personal care category. Bare medical or unrelated equipment labels are not inferred from a shared word."
+    }
+  ],
+  "canonical_destinations": [
+    "Agriculture",
+    "Antiques",
+    "Arts and crafts",
+    "Automotive accessories",
+    "Baby products",
+    "Books",
+    "Camping equipment",
+    "Clothing and accessories",
+    "Collectibles",
+    "Commercial equipment",
+    "Electronic Device Accessories",
+    "Electronics",
+    "Furniture",
+    "Garden and outdoor gear",
+    "Health and personal care",
+    "Home decor",
+    "Kitchen and household items",
+    "Musical instruments",
+    "Other used products",
+    "Pet supplies",
+    "Sports equipment",
+    "Stationery and office supplies",
+    "Tools",
+    "Toys and games",
+    "Vehicles"
+  ]
+}

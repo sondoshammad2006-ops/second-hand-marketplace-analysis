@@ -1,0 +1,87 @@
+{
+  "records": 1801,
+  "students": 120,
+  "original_categories": 84,
+  "final_categories": 25,
+  "changed_records": 164,
+  "category_frequencies": {
+    "Books": 145,
+    "Musical instruments": 72,
+    "Kitchen and household items": 253,
+    "Sports equipment": 138,
+    "Electronics": 401,
+    "Furniture": 191,
+    "Clothing and accessories": 277,
+    "Tools": 73,
+    "Toys and games": 110,
+    "Other used products": 48,
+    "Vehicles": 35,
+    "Home decor": 16,
+    "Electronic Device Accessories": 5,
+    "Health and personal care": 9,
+    "Arts and crafts": 1,
+    "Baby products": 3,
+    "Antiques": 3,
+    "Commercial equipment": 2,
+    "Camping equipment": 1,
+    "Stationery and office supplies": 10,
+    "Collectibles": 1,
+    "Automotive accessories": 1,
+    "Agriculture": 1,
+    "Pet supplies": 2,
+    "Garden and outdoor gear": 3
+  },
+  "assignment_sha256": "9523709553d17d1c21219272f8b0f45663b3c0dbfe74c7e1165b3c0a249adf8d",
+  "evidence": "Independent projection of the verified category assignments using only the explicitly approved Personal care -> Health and personal care category-level merge; all other assignments are preserved.",
+  "approved_scope_merge": {
+    "source": "Personal care",
+    "destination": "Health and personal care",
+    "records_moved": 6,
+    "newly_changed_from_84_category_baseline": 4,
+    "already_changed_from_baseline": 2,
+    "records": [
+      {
+        "record_id": "889753ed73ef39ab3ca4a1724882846d1cddda849e6531365f39a0b6916c6319",
+        "baseline_category": "Beauty and personal care",
+        "previous_final_category": "Personal care",
+        "final_category": "Health and personal care",
+        "title": "Burberry Her Perfume – Lightly Used"
+      },
+      {
+        "record_id": "839ff7743ede663b0a1ed8d613c2b7a9a6cf78e3d691bf70fedccc46d64b7c87",
+        "baseline_category": "Other",
+        "previous_final_category": "Personal care",
+        "final_category": "Health and personal care",
+        "title": "Bath & Body Works Winter Cherry Blossom Fragrance Mist 236ml"
+      },
+      {
+        "record_id": "16f38f8a702e5c795694913f7c91e4a0ed0e999b84cd370f5ca184b2f2f2387a",
+        "baseline_category": "Personal care",
+        "previous_final_category": "Personal care",
+        "final_category": "Health and personal care",
+        "title": "Wooden Paddle Hairbrush"
+      },
+      {
+        "record_id": "11df1c79535be29d318c6a03b0e106d651612363d333d7a7926e635f62007b2b",
+        "baseline_category": "Personal care",
+        "previous_final_category": "Personal care",
+        "final_category": "Health and personal care",
+        "title": "CRASTS black electric hair clipper"
+      },
+      {
+        "record_id": "0d2a32f0ff99d1b0109f257f2053d917e348cc37960024f0e663d79c3355dae1",
+        "baseline_category": "Personal care",
+        "previous_final_category": "Personal care",
+        "final_category": "Health and personal care",
+        "title": "Hair Dryer"
+      },
+      {
+        "record_id": "5667b521b7d8057d6f1bc026a991c2182652d1fa6f0115bc46214ff69129942a",
+        "baseline_category": "Personal care",
+        "previous_final_category": "Personal care",
+        "final_category": "Health and personal care",
+        "title": "Hair Straightener"
+      }
+    ]
+  }
+}
